@@ -1,0 +1,10 @@
+; Copy this file to ../readonly.cnf, fill in the credentials and `chmod 600`.
+; The dump tool passes the file via mysql/mysqldump --defaults-extra-file.
+
+[client]
+user=kix_export_readonly
+password=CHANGE_ME
+host=localhost
+; Optional:
+; port=3306
+; socket=/var/run/mysqld/mysqld.sock

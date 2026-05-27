@@ -1,0 +1,10 @@
+# Stopwords for --stopwords-file (one per line, '#' starts a comment).
+# Terms listed here are excluded from name/login redaction so common
+# organisation words do not get over-redacted. Lowercased before matching.
+#
+# Replace these with terms relevant for your installation.
+hamburg
+rechenzentrum
+helmut-schmidt-universitaet
+helmut-schmidt-universität
+unibw

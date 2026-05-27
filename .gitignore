@@ -1,0 +1,31 @@
+# Runtime artefacts
+out/
+handoff/
+*.salt
+anonymization_salt.txt
+*.llm-cache.jsonl
+*.audit.json
+*.jsonl
+
+# Credentials / local config
+*.cnf
+readonly.cnf
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
